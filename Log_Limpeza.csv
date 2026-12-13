@@ -1,0 +1,18 @@
+﻿regra,registros_afetados,detalhe
+Linhas originais,1020,Total lido do CSV
+Duplicados removidos,20,Mesmo registro_id repetido (19 idênticos + 1 com valor inválido em RP-00010)
+Datas padronizadas,954,"AAAA-MM-DD, DD/MM/AAAA e MM-DD-AAAA convertidos para data"
+Datas inválidas,46,Texto 'data_invalida' -> vazio (linha mantida)
+Subgênero padronizado,1000,darkromance/dark_romance -> dark romance; fantasia_sombria -> fantasia sombria; infanto_juvenil -> infanto juvenil
+UF corrigida pela cidade,791,Cidade determina a UF (inclui 'mg' minúsculo e UFs trocadas)
+Erro de digitação,353,'procesado' -> 'processado' (contagem na base bruta)
+Vazios em classificacao_indicativa,240,Preenchidos com 'nao_informado'
+Vazios em comentario,490,Preenchidos com 'sem_comentario'
+Vazios em interacao,260,Preenchidos com 'nao_informado'
+Vazios em status_avaliacao,307,Preenchidos com 'nao_informado'
+Valor impossível em avaliacao_capitulo,0,nota fora da escala 1-5 -> vazio
+Valor impossível em qualidade_texto_score,1,score fora da escala 0-10 -> vazio
+Valor impossível em idade_usuario,1,idade < 10 anos (marcada 'IDADE INVALIDA') -> vazio
+Outlier de tempo_leitura_min,1,"Acima de Q3+1,5*IQR = 183.6 min; mantido e sinalizado"
+Coluna criada: obra_bem_avaliada,242,sim quando avaliacao_obra >= 4
+Linhas finais,1000,Base tratada
